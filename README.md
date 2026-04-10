@@ -117,21 +117,17 @@ celery -A app.celery worker --loglevel=info
 
 ## Test Credentials
 
-Add your evaluator-ready credentials here before submission:
-
-```text
 Admin:
-Email: admin@example.com
-Password: ********
+Email: admin@placement.com
+Password: admin123
 
 Company:
-Email: company@example.com
-Password: ********
+Email: uicompany@test.com
+Password: 123456
 
 Student:
-Email: student@example.com
-Password: ********
-```
+Email: uistudent@test.com
+Password: 123456
 
 ## Demonstration Flow
 
